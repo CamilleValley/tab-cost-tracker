@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tab Cost Tracker</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: sans-serif;
+    }
+    h1 {
+      font-size: 18px;
+      margin-top: 0;
+    }
+    .section {
+      margin-bottom: 15px;
+    }
+    .value {
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      margin: 10px 0;
+    }
+    .domain {
+      font-size: 14px;
+      color: #666;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tab Cost Tracker</h1>
+  
+  <div class="section">
+    <div class="domain" id="currentDomain">-</div>
+    <div class="value" id="currentCost">$0.00</div>
+    <div>Current Tab Cost</div>
+  </div>
+  
+  <div class="section">
+    <div class="value" id="todayCost">$0.00</div>
+    <div>Today's Total Cost</div>
+  </div>
+  
+  <button id="reset">Reset Today's Total</button>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

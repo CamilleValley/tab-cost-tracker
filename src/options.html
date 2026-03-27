@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tab Cost Tracker Options</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    label { display: block; margin-top: 10px; }
+    input, textarea { width: 100%; margin-top: 5px; }
+    button { margin-top: 20px; padding: 10px 20px; }
+  </style>
+</script>
+</head>
+<body>
+  <h1>Settings</h1>
+  <label for="hourlyRate">Hourly Rate ($):</label>
+  <input type="number" id="hourlyRate" placeholder="e.g., 50">
+
+  <label for="trackedDomains">Tracked Domains (one per line):</label>
+  <textarea id="trackedDomains" placeholder="e.g., facebook.com&#10;twitter.com"></textarea>
+
+  <button id="save">Save</button>
+  <div id="status"></div>
+
+  <script src="options.js"></script>
+</body>
+</html>

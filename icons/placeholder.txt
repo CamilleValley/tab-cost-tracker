@@ -1,0 +1,4 @@
+Icon placeholders for Chrome Extension MVP
+
+This file serves as a placeholder to ensure the icons directory exists.
+Actual icon files (icon16.png, icon48.png, icon128.png) should be added here for a complete extension.

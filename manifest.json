@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Cost Tracker",
+  "version": "1.0.0",
+  "description": "Tracks time spent on tabs and calculates cost based on hourly rate.",
+  "permissions": ["storage", "tabs"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_popup": "src/popup.html"
+  },
+  "options_page": "src/options.html"
+}
